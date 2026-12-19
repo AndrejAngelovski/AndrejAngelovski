@@ -44,7 +44,7 @@ I design and ship **applied AI for operators, clinicians and researchers**. Two 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg">
-  <img alt="Research: CIIT 2023 paper on day-ahead solar and wind power forecasting with machine learning; CIIT 2018 paper on advanced STEM education; thesis in progress on wake-aware wind forecasting. Awards: Techstars Startup Weekend winner 2024; ADAC Automotive Challenge 2nd place 2024; Primatijada 2023 silver medal for best paper in informatics. Programs: HEC Paris Incubator 2024; German Government scholarship at Uniper 2024; TUM.AI hackathon medical track." src="assets/recognition-light.svg" width="100%">
+  <img alt="Research: CIIT 2023 paper on day-ahead solar and wind power forecasting with machine learning; CIIT 2018 paper on advanced STEM education. Awards: Techstars Startup Weekend winner 2024; ADAC Automotive Challenge 2nd place 2024; Primatijada 2023 silver medal for best paper in informatics. Programs: HEC Paris Incubator 2024; German Government scholarship at Uniper 2024; TUM.AI hackathon medical track." src="assets/recognition-light.svg" width="100%">
 </picture>
 
 <br><br>

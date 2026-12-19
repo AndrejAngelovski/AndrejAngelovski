@@ -349,7 +349,6 @@ RECOGNITION = [
     ("RESEARCH", [
         ("CIIT 2023 · published paper", ["Day-ahead solar and wind power", "forecasting with machine learning"]),
         ("CIIT 2018 · published paper", ["New Youth Initiative for Advanced", "STEM Education"]),
-        ("Thesis, in progress", ["Wake-aware wind forecasting:", "3 wake models, 134 turbines"]),
     ]),
     ("AWARDS", [
         ("Techstars Startup Weekend", ["Winner · 2024"]),
