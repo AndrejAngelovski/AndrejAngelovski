@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" viewBox="0 0 600 350" role="img" aria-labelledby="tverd dverd">
+  <title id="tverd">verigate</title>
+  <desc id="dverd">A CI gate for AI-written Python. Proves code against its contracts with Z3, then checks the contracts aren&#x27;t vacuous.</desc>
+  <defs>
+    <linearGradient id="inkverd" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#D5EFFF"/><stop offset=".55" stop-color="#87CDDD"/><stop offset="1" stop-color="#38ADFA"/>
+    </linearGradient>
+    <linearGradient id="fadeverd" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#87CDDD" stop-opacity="0"/><stop offset=".15" stop-color="#87CDDD" stop-opacity=".35"/><stop offset="1" stop-color="#38ADFA" stop-opacity=".45"/>
+    </linearGradient>
+    <radialGradient id="g1verd" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#38ADFA" stop-opacity=".30"/><stop offset="1" stop-color="#38ADFA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2verd" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#87CDDD" stop-opacity=".20"/><stop offset="1" stop-color="#87CDDD" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridverd" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity=".04"/>
+    </pattern>
+  </defs>
+  <style>
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+  <clipPath id="cverd"><rect width="600" height="350" rx="18"/></clipPath>
+  <g clip-path="url(#cverd)">
+    <rect width="600" height="350" fill="#0A1D26"/>
+
+    <ellipse cx="570" cy="-20" rx="280" ry="180" fill="url(#g1verd)"/>
+    <rect x="0" y="0" width="600" height="4" fill="#38ADFA"/>
+    <rect x="36" y="34" width="54" height="54" rx="14" fill="#38ADFA" fill-opacity=".10" stroke="#38ADFA" stroke-opacity=".35"/>
+    <g transform="translate(43 41)" fill="none" stroke="#38ADFA" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 4 L34 9 V19 C34 28 28 34 20 37 C12 34 6 28 6 19 V9 Z M13 20 l5 5 l9 -10"/></g>
+    <rect x="421" y="40" width="143" height="32" rx="16" fill="#38ADFA" fill-opacity=".12" stroke="#38ADFA" stroke-opacity=".45"/><circle class="pulse" cx="438" cy="56" r="4.5" fill="#38ADFA"/><text x="451" y="60.9" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="14" letter-spacing=".04em" fill="#38ADFA">OPEN SOURCE</text>
+    <text x="36" y="128" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="14" letter-spacing=".16em" fill="#8F95A8">VERIFICATION</text>
+    <text x="35" y="168" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="35" font-weight="750" letter-spacing="-.022em" fill="#F4F5FA">verigate</text>
+    <text x="36" y="206" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#C9CDDB">A CI gate for AI-written Python. Proves code</text><text x="36" y="236" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#C9CDDB">against its contracts with Z3, then checks</text><text x="36" y="266" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#C9CDDB">the contracts aren&#x27;t vacuous.</text>
+    <rect x="36" y="290" width="100" height="32" rx="16" fill="#0E2630" stroke="#FFFFFF" stroke-opacity=".09"/><text x="49" y="311.2" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="15" fill="#C9CDDB">Z3 / SMT</text><rect x="144" y="290" width="119" height="32" rx="16" fill="#0E2630" stroke="#FFFFFF" stroke-opacity=".09"/><text x="157" y="311.2" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="15" fill="#C9CDDB">Hypothesis</text><rect x="271" y="290" width="156" height="32" rx="16" fill="#0E2630" stroke="#FFFFFF" stroke-opacity=".09"/><text x="284" y="311.2" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="15" fill="#C9CDDB">Mutation tests</text>
+    <text x="566" y="314" text-anchor="end" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" fill="#38ADFA">→</text>
+  </g>
+  <rect x=".5" y=".5" width="599" height="349" rx="17.5" fill="none" stroke="#FFFFFF" stroke-opacity=".09"/>
+</svg>

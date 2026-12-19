@@ -1,64 +1,64 @@
 <a href="https://andrej-portfolio-three.vercel.app">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="header-light.svg">
-    <img alt="Andrej Angelovski — AI systems that hold up when the stakes are real." src="header-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="Andrej Angelovski · AI & software engineer · AI systems that hold up when the stakes are real. Open to remote AI roles." src="assets/hero-light.svg" width="100%">
   </picture>
 </a>
 
 <p align="center">
-  <a href="https://andrej-portfolio-three.vercel.app"><b>Portfolio</b></a> ·
-  <a href="https://andrej-portfolio-three.vercel.app/#work">Case studies</a> ·
-  <a href="https://github.com/AndrejAngelovski/verigate">verigate</a> ·
-  <a href="https://www.makedonskadrzava.com">MakedonskaDrzava.com</a>
+  <a href="https://andrej-portfolio-three.vercel.app"><b>Portfolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://andrej-portfolio-three.vercel.app/#work">Case studies</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://andrej-portfolio-three.vercel.app/#recruiters">For recruiters</a>&nbsp;&nbsp;·&nbsp;&nbsp;<a href="https://andrej-portfolio-three.vercel.app/#contact">Contact</a>
 </p>
 
-I design and ship **applied AI for operators, clinicians and researchers**: retrieval that cites its sources, LLM pipelines that verify before they act, and operational tools with an audit trail. Most recently I built a multi-stage LLM risk pipeline and RDF knowledge graphs at **Umanitek** (Zug, remote).
+<br>
 
-> **Open to** remote AI/ML and AI product engineering roles: B2B contract first, full-time considered. EU and US East overlap.
+I design and ship **applied AI for operators, clinicians and researchers**. Two products are live, and every project carries its evidence: what is tested, what is in production, and what isn't built yet.
 
-## Selected work
+<br>
 
-| | Project | What it is | Status |
-|---|---|---|---|
-| 🛡️ | **[verigate](https://github.com/AndrejAngelovski/verigate)** | CI gate for AI-written Python. It proves code against its contracts with **Z3**, then mutation-tests the contracts so a model can't pass with a contract that checks nothing. | Open source · v0.1 |
-| 📚 | **[MakedonskaDrzava.com](https://www.makedonskadrzava.com)** | Digital heritage library for a low-resource language. RAG over ~300 books, where embeddings plus author/period metadata make every answer cite its source. 12 languages. | Live |
-| ✉️ | **[Mailathon](https://mailathon-web.vercel.app)** | AI email platform with a "brand brain" that keeps campaigns at scale on-message. | Live |
-| 🫀 | **[Holter ECG review](https://andrej-portfolio-three.vercel.app/#holter)** | Clinician-led 24-hour ECG workstation. Every machine finding is a *proposal* until a human confirms it. Frozen, reproducible reports. React · Cloudflare · Python · Electron. ~320 tests. | Prototype |
-| 🛫 | **[AirGo Control Tower](https://andrej-portfolio-three.vercel.app/#airgo)** | Airport-parking operations: an event-sourced command log, a 3D digital twin of the lot, six server-scoped roles, offline-first. | Prototype |
-| 🕸️ | **[Guardian pipeline](https://andrej-portfolio-three.vercel.app/#experience)** · Umanitek | Triage → analysis → review LLM pipeline with cross-provider fallback, plus RDF/SPARQL knowledge graphs and a 131-KPI observability layer. | Delivered |
+### Selected work
 
-<sub>Most of these repositories are private. Full case studies, screenshots and evidence are on the <a href="https://andrej-portfolio-three.vercel.app">portfolio</a>.</sub>
+<a href="https://github.com/AndrejAngelovski/verigate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-verigate-dark.svg"><img alt="verigate — a CI gate for AI-written Python that proves code against its contracts with Z3 and checks the contracts are not vacuous. Open source." src="assets/card-verigate-light.svg" width="49%"></picture></a>&nbsp;<a href="https://www.makedonskadrzava.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-makedonska-dark.svg"><img alt="MakedonskaDrzava.com — digital heritage library with retrieval-augmented answers that cite their source. Live." src="assets/card-makedonska-light.svg" width="49%"></picture></a>
+<a href="https://andrej-portfolio-three.vercel.app/#holter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-holter-dark.svg"><img alt="Holter ECG review — clinician-led 24-hour ECG workstation where machine findings stay proposals until confirmed. Prototype." src="assets/card-holter-light.svg" width="49%"></picture></a>&nbsp;<a href="https://andrej-portfolio-three.vercel.app/#airgo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-airgo-dark.svg"><img alt="AirGo Control Tower — airport-parking operations with event-sourced commands and a 3D digital twin. Prototype." src="assets/card-airgo-light.svg" width="49%"></picture></a>
+<a href="https://mailathon-web.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mailathon-dark.svg"><img alt="Mailathon — AI email platform with a brand brain that keeps campaigns on-message. Live." src="assets/card-mailathon-light.svg" width="49%"></picture></a>&nbsp;<a href="https://andrej-portfolio-three.vercel.app/#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-guardian-dark.svg"><img alt="Guardian pipeline at Umanitek — multi-stage LLM pipeline with RDF knowledge graphs and a 131-KPI observability layer. Delivered." src="assets/card-guardian-light.svg" width="49%"></picture></a>
 
-## How I build
+<sub>Most of these repositories are private. Screens, architecture and evidence for each are in the <a href="https://andrej-portfolio-three.vercel.app/#work">case studies</a>.</sub>
 
-- **Evidence over claims.** Every project states what is tested, what is live and what isn't built yet.
-- **Humans sign, models propose.** In clinical and operational systems the model never gets the final word.
-- **The audit row is the product.** State, event and audit entry are written in one transaction.
-- **Ground it or don't say it.** Retrieval that cites, contracts that aren't vacuous, gates that fail loudly.
+<br><br>
 
-## Stack
+### How I build
 
-<p>
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0C222C?style=flat-square&logo=typescript&logoColor=87CDDD">
-  <img alt="Python" src="https://img.shields.io/badge/Python-0C222C?style=flat-square&logo=python&logoColor=87CDDD">
-  <img alt="React" src="https://img.shields.io/badge/React-0C222C?style=flat-square&logo=react&logoColor=87CDDD">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-0C222C?style=flat-square&logo=nextdotjs&logoColor=87CDDD">
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-0C222C?style=flat-square&logo=fastapi&logoColor=87CDDD">
-  <img alt="Postgres" src="https://img.shields.io/badge/Postgres-0C222C?style=flat-square&logo=postgresql&logoColor=87CDDD">
-  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare_Workers-0C222C?style=flat-square&logo=cloudflare&logoColor=87CDDD">
-  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-0C222C?style=flat-square&logo=threedotjs&logoColor=87CDDD">
-  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-0C222C?style=flat-square&logo=playwright&logoColor=87CDDD">
-  <br>
-  <img alt="LLM pipelines" src="https://img.shields.io/badge/LLM_pipelines-071820?style=flat-square">
-  <img alt="RAG" src="https://img.shields.io/badge/RAG_%26_embeddings-071820?style=flat-square">
-  <img alt="RDF / SPARQL" src="https://img.shields.io/badge/RDF_%2F_SPARQL-071820?style=flat-square">
-  <img alt="Z3 / SMT" src="https://img.shields.io/badge/Z3_%2F_SMT-071820?style=flat-square">
-  <img alt="Time-series ML" src="https://img.shields.io/badge/Time--series_ML-071820?style=flat-square">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/principles-dark.svg">
+  <img alt="01 Evidence over claims. 02 Humans sign, models propose. 03 The audit row is the product. 04 Ground it or don't say it." src="assets/principles-light.svg" width="100%">
+</picture>
+
+<br><br>
+
+### Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Languages: TypeScript, Python, SQL. Product: React, Next.js, Node, FastAPI, Three.js, Electron. AI and data: LLM pipelines, RAG, RDF/SPARQL, Postgres, SQLite, time-series ML. Assurance: Z3, Hypothesis, Playwright, pytest, mutation testing. Infra: Cloudflare Workers, D1/R2, Vercel, GitHub Actions." src="assets/stack-light.svg" width="100%">
+</picture>
+
+<br><br>
+
+### Experience
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
+  <img alt="2023 Loka, data engineering intern. 2023 MANU, machine learning intern. 2024 Uniper Renewables, AI engineering intern. 2025 founder and product builder. 2026 Umanitek, AI and knowledge graph engineer." src="assets/timeline-light.svg" width="100%">
+</picture>
+
+<br><br>
+
+<p align="center">
+  <b>Open to remote AI/ML and AI product engineering roles</b> · B2B contract first, full-time considered<br>
+  <sub>Skopje, North Macedonia · CET, overlapping EU and US East · English C1 · German · French · Macedonian</sub><br>
+  <sub>Computer Science &amp; Engineering, FCSE · Ss. Cyril and Methodius University</sub>
 </p>
 
-## Background
-
-**Umanitek** — AI &amp; knowledge graph engineer, 2026 · **Uniper Renewables** — AI engineering intern (German Government scholarship), Düsseldorf, 2024 · **Macedonian Academy of Sciences and Arts** — ML intern on wind &amp; solar forecasting, 2023 · **FCSE / FINKI**, Ss. Cyril and Methodius University — Computer Science &amp; Engineering.
-
-<sub>Skopje, North Macedonia · CET · English C1 · German · French · Macedonian</sub>
+<p align="center">
+  <a href="https://andrej-portfolio-three.vercel.app/#contact"><b>Start a conversation →</b></a>
+</p>
