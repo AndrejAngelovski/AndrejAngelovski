@@ -14,6 +14,8 @@ from pathlib import Path
 from html import escape
 
 OUT = Path(__file__).resolve().parent.parent / "assets"
+# Bump when graphics change: GitHub caches images by path, so new names show at once.
+VERSION = "ed"
 OUT.mkdir(exist_ok=True)
 
 SANS = "Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif"
@@ -211,9 +213,9 @@ def card(p, t, name):
 def main():
     keep = set()
     for name, t in THEMES.items():
-        files = {f"hero-{name}.svg": hero(t, name)}
+        files = {f"hero-{name}-{VERSION}.svg": hero(t, name)}
         for p in PROJECTS:
-            files[f"card-{p['slug']}-{name}.svg"] = card(p, t, name)
+            files[f"card-{p['slug']}-{name}-{VERSION}.svg"] = card(p, t, name)
         for fn, svg in files.items():
             (OUT / fn).write_text(svg, encoding="utf-8")
             keep.add(fn)
