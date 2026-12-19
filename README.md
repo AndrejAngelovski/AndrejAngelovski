@@ -14,6 +14,11 @@
 
 I design and ship **applied AI for operators, clinicians and researchers**. Two products are live, and every project carries its evidence: what is tested, what is in production, and what isn't built yet.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
+  <img alt="At a glance: 2 live products, 37 projects with 31 that have real screens, 2 published papers, and 900+ contributions in the last year." src="assets/metrics-light.svg" width="100%">
+</picture>
+
 <br>
 
 ### Selected work
@@ -35,11 +40,11 @@ I design and ship **applied AI for operators, clinicians and researchers**. Two 
 
 <br><br>
 
-### Stack
+### Research &amp; recognition
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="Languages: TypeScript, Python, SQL. Product: React, Next.js, Node, FastAPI, Three.js, Electron. AI and data: LLM pipelines, RAG, RDF/SPARQL, Postgres, SQLite, time-series ML. Assurance: Z3, Hypothesis, Playwright, pytest, mutation testing. Infra: Cloudflare Workers, D1/R2, Vercel, GitHub Actions." src="assets/stack-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/recognition-dark.svg">
+  <img alt="Research: CIIT 2023 paper on day-ahead solar and wind power forecasting with machine learning; CIIT 2018 paper on advanced STEM education; thesis in progress on wake-aware wind forecasting. Awards: Techstars Startup Weekend winner 2024; ADAC Automotive Challenge 2nd place 2024; Primatijada 2023 silver medal for best paper in informatics. Programs: HEC Paris Incubator 2024; German Government scholarship at Uniper 2024; TUM.AI hackathon medical track." src="assets/recognition-light.svg" width="100%">
 </picture>
 
 <br><br>
@@ -48,7 +53,16 @@ I design and ship **applied AI for operators, clinicians and researchers**. Two 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg">
-  <img alt="2023 Loka, data engineering intern. 2023 MANU, machine learning intern. 2024 Uniper Renewables, AI engineering intern. 2025 founder and product builder. 2026 Umanitek, AI and knowledge graph engineer." src="assets/timeline-light.svg" width="100%">
+  <img alt="2026 Umanitek, AI and knowledge graph engineer. 2025 to now, founder and product builder. 2024 Uniper Renewables, AI engineering intern. 2023 MANU, machine learning intern. 2023 Loka, data engineering intern. 2022 A1 Telekom Austria, data analysis intern." src="assets/timeline-light.svg" width="100%">
+</picture>
+
+<br><br>
+
+### Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img alt="Languages: TypeScript, Python, SQL. Product: React, Next.js, Node, FastAPI, Three.js, Electron. AI and data: LLM pipelines, RAG, RDF/SPARQL, Postgres, SQLite, time-series ML. Assurance: Z3, Hypothesis, Playwright, pytest, mutation testing. Infra: Cloudflare Workers, D1/R2, Vercel, GitHub Actions." src="assets/stack-light.svg" width="100%">
 </picture>
 
 <br><br>

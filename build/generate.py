@@ -7,6 +7,7 @@ Type scale note: a full-width 1200px SVG is shown at ~780px on a GitHub
 profile (scale ~0.65), and a half-width 600px card at ~390px. Keep body text
 at >= 18px in SVG units so it reads at >= 11.5px on screen.
 """
+import os
 from pathlib import Path
 from html import escape
 
@@ -293,6 +294,7 @@ TIMELINE = [
     ("2024", "Uniper Renewables", "AI engineering intern · Düsseldorf, German Government scholarship", False),
     ("2023", "MANU", "Machine learning intern · wind & solar power forecasting", False),
     ("2023", "Loka", "Data engineering intern · ETL pipelines", False),
+    ("2022", "A1 Telekom Austria", "Data analysis intern · sales planning, digit OCR", False),
 ]
 
 
@@ -318,9 +320,78 @@ def timeline(t, name):
                  "; ".join(f"{y} {o}: {r}" for y, o, r, _ in TIMELINE), bg=t["bg2"])
 
 
+# ---------------------------------------------------------------- at a glance (metrics)
+def contributions():
+    """Last-year contribution total. CI passes it in; locally falls back to a floor."""
+    raw = os.environ.get("PROFILE_CONTRIBUTIONS", "").strip()
+    return f"{int(raw):,}" if raw.isdigit() and int(raw) >= 100 else "900+"
+
+
+def metrics(t, name):
+    uid = "m" + name[0]
+    items = [("2", "live products"), ("37", "projects, 31 with real screens"),
+             ("2", "published papers"), (contributions(), "contributions in the last year")]
+    w, h, m = 1200, 150, 40
+    col_w = (w - 2 * m) / len(items)
+    parts = []
+    for i, (num, label) in enumerate(items):
+        x = m + i * col_w + 28
+        if i:
+            parts.append(f'<rect x="{m + i*col_w:.0f}" y="34" width="1" height="82" fill="{t["line"]}" fill-opacity="{t["line2_o"]}"/>')
+        parts.append(f'<text x="{x:.0f}" y="84" font-family="{SANS}" font-size="50" font-weight="800" letter-spacing="-.03em" fill="url(#ink{uid})">{escape(num)}</text>')
+        parts.append(f'<text x="{x:.0f}" y="114" font-family="{SANS}" font-size="17" fill="{t["muted"]}">{escape(label)}</text>')
+    return frame(w, h, t, "".join(parts), uid, "At a glance",
+                 "; ".join(f"{n} {l}" for n, l in items), bg=t["panel"])
+
+
+# ---------------------------------------------------------------- research & recognition
+RECOGNITION = [
+    ("RESEARCH", [
+        ("CIIT 2023 · published paper", ["Day-ahead solar and wind power", "forecasting with machine learning"]),
+        ("CIIT 2018 · published paper", ["New Youth Initiative for Advanced", "STEM Education"]),
+        ("Thesis, in progress", ["Wake-aware wind forecasting:", "3 wake models, 134 turbines"]),
+    ]),
+    ("AWARDS", [
+        ("Techstars Startup Weekend", ["Winner · 2024"]),
+        ("ADAC Automotive Challenge", ["2nd place · 2024"]),
+        ("Primatijada 2023", ["Silver medal, best paper", "in informatics"]),
+    ]),
+    ("PROGRAMS", [
+        ("HEC Paris Incubator", ["With biox-ai · 2024"]),
+        ("Uniper, Düsseldorf", ["German Government scholarship,", "AI engineering · 2024"]),
+        ("TUM.AI hackathon", ["Medical track"]),
+    ]),
+]
+
+
+def recognition(t, name):
+    uid = "r" + name[0]
+    w, m, gap = 1200, 40, 20
+    col_w = (w - 2 * m - 2 * gap) / 3
+    top, item_h = 40, 104
+    h = top + 62 + item_h * 3 + 46
+    parts = []
+    for c, (label, items) in enumerate(RECOGNITION):
+        x = m + c * (col_w + gap)
+        parts.append(f'<rect x="{x:.0f}" y="{top}" width="{col_w:.0f}" height="{h - top - 28}" rx="16" fill="{t["panel"]}" stroke="{t["line"]}" stroke-opacity="{t["line_o"]}"/>')
+        parts.append(f'<text x="{x+28:.0f}" y="{top+42}" font-family="{MONO}" font-size="15" letter-spacing=".16em" fill="{t["a1"]}">{label}</text>')
+        parts.append(f'<rect x="{x+28:.0f}" y="{top+54}" width="28" height="2" fill="{t["a2"]}"/>')
+        for i, (head, sub) in enumerate(items):
+            y = top + 96 + i * item_h
+            parts.append(f'<circle cx="{x+33:.0f}" cy="{y-6}" r="4" fill="{t["a2"]}"/>')
+            parts.append(f'<text x="{x+48:.0f}" y="{y}" font-family="{SANS}" font-size="19.5" font-weight="700" fill="{t["ink"]}">{escape(head)}</text>')
+            for j, s in enumerate(sub):
+                parts.append(f'<text x="{x+48:.0f}" y="{y+27+j*23}" font-family="{SANS}" font-size="16.5" fill="{t["muted"]}">{escape(s)}</text>')
+    return frame(w, h, t, "".join(parts), uid, "Research and recognition",
+                 "; ".join(f"{l}: " + ", ".join(f"{hd} ({' '.join(s)})" for hd, s in its) for l, its in RECOGNITION),
+                 bg=t["bg2"])
+
+
 def main():
     for name, t in THEMES.items():
         files = {f"hero-{name}.svg": hero(t, name),
+                 f"metrics-{name}.svg": metrics(t, name),
+                 f"recognition-{name}.svg": recognition(t, name),
                  f"principles-{name}.svg": principles(t, name),
                  f"stack-{name}.svg": stack(t, name),
                  f"timeline-{name}.svg": timeline(t, name)}
