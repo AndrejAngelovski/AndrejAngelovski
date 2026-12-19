@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="thl dhl">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="thl dhl">
   <title id="thl">Andrej Angelovski</title>
-  <desc id="dhl">AI and software engineer in Skopje. AI systems that hold up when the stakes are real. Open to remote AI roles.</desc>
+  <desc id="dhl">Andrej Angelovski. I build AI systems that have to be right. Applied AI, knowledge graphs, verification. Skopje.</desc>
   <defs>
     <linearGradient id="inkhl" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#0B4F8A"/><stop offset=".55" stop-color="#0E7490"/><stop offset="1" stop-color="#1E7BE0"/>
     </linearGradient>
     <linearGradient id="fadehl" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0E7490" stop-opacity="0"/><stop offset=".15" stop-color="#0E7490" stop-opacity=".35"/><stop offset="1" stop-color="#1E7BE0" stop-opacity=".45"/>
+      <stop offset="0" stop-color="#0E7490" stop-opacity="0"/><stop offset=".3" stop-color="#0E7490" stop-opacity=".35"/><stop offset="1" stop-color="#1E7BE0" stop-opacity=".5"/>
     </linearGradient>
     <radialGradient id="g1hl" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#1E7BE0" stop-opacity=".16"/><stop offset="1" stop-color="#1E7BE0" stop-opacity="0"/>
+      <stop offset="0" stop-color="#1E7BE0" stop-opacity=".14"/><stop offset="1" stop-color="#1E7BE0" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="g2hl" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#0E7490" stop-opacity=".12"/><stop offset="1" stop-color="#0E7490" stop-opacity="0"/>
+      <stop offset="0" stop-color="#0E7490" stop-opacity=".10"/><stop offset="1" stop-color="#0E7490" stop-opacity="0"/>
     </radialGradient>
     <pattern id="gridhl" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#03141A" stroke-opacity=".045"/>
@@ -23,29 +23,26 @@
 @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
 
-.trace{stroke-dasharray:20 2400;animation:run 7s cubic-bezier(.45,0,.2,1) infinite}
-.halo{animation:halo 3.2s ease-in-out infinite;transform-origin:1124px 376px}
-@keyframes run{from{stroke-dashoffset:2420}to{stroke-dashoffset:0}}
-@keyframes halo{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:1;transform:scale(1.12)}}
+.trace{stroke-dasharray:18 900;animation:run 6s cubic-bezier(.45,0,.2,1) infinite}
+@keyframes run{from{stroke-dashoffset:918}to{stroke-dashoffset:0}}
 </style>
-  <clipPath id="chl"><rect width="1200" height="430" rx="18"/></clipPath>
+  <clipPath id="chl"><rect width="1200" height="360" rx="18"/></clipPath>
   <g clip-path="url(#chl)">
-    <rect width="1200" height="430" fill="#FFFFFF"/>
+    <rect width="1200" height="360" fill="#FFFFFF"/>
 
-    <rect width="1200" height="430" fill="url(#gridhl)"/>
-    <ellipse cx="1060" cy="40" rx="460" ry="300" fill="url(#g1hl)"/>
-    <ellipse cx="700" cy="470" rx="420" ry="220" fill="url(#g2hl)"/>
+    <ellipse cx="1080" cy="30" rx="460" ry="280" fill="url(#g1hl)"/>
+    <ellipse cx="860" cy="400" rx="380" ry="200" fill="url(#g2hl)"/>
+    <text x="72" y="92" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="15" letter-spacing=".22em" fill="#5B6576">ANDREJ ANGELOVSKI</text>
+    <rect x="72" y="110" width="36" height="2" fill="#1E7BE0"/>
+    <text x="68" y="186" font-family="'Iowan Old Style','Palatino Linotype',Charter,'Source Serif Pro',Georgia,serif" font-size="62" font-weight="500" letter-spacing="-.012em" fill="#03141A">I build AI systems</text>
+    <text x="68" y="258" font-family="'Iowan Old Style','Palatino Linotype',Charter,'Source Serif Pro',Georgia,serif" font-size="62" font-weight="500" font-style="italic" letter-spacing="-.012em" fill="url(#inkhl)">that have to be right.</text>
+    <text x="72" y="312" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" fill="#5B6576">Applied AI  ·  knowledge graphs  ·  verification  ·  Skopje</text>
     <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M64 376 H330 l9 -7 l7 14 l9 -48 l11 78 l9 -40 l7 9 H640 l9 -7 l7 14 l9 -48 l11 78 l9 -40 l7 9 H930 l9 -7 l7 14 l9 -48 l11 78 l9 -40 l7 9 H1094" stroke="url(#fadehl)" stroke-width="2"/>
-      <path class="trace" d="M64 376 H330 l9 -7 l7 14 l9 -48 l11 78 l9 -40 l7 9 H640 l9 -7 l7 14 l9 -48 l11 78 l9 -40 l7 9 H930 l9 -7 l7 14 l9 -48 l11 78 l9 -40 l7 9 H1094" stroke="#0B4F8A" stroke-width="3"/>
+      <path d="M720 292 H790 l8 -6 l6 12 l8 -42 l10 68 l8 -34 l6 8 H940 l8 -6 l6 12 l8 -42 l10 68 l8 -34 l6 8 H1090" stroke="url(#fadehl)" stroke-width="1.8"/>
+      <path class="trace" d="M720 292 H790 l8 -6 l6 12 l8 -42 l10 68 l8 -34 l6 8 H940 l8 -6 l6 12 l8 -42 l10 68 l8 -34 l6 8 H1090" stroke="#0B4F8A" stroke-width="2.6"/>
     </g>
-    <circle class="halo" cx="1124" cy="376" r="22" fill="#1E7BE0" fill-opacity=".12" stroke="#1E7BE0" stroke-opacity=".6"/>
-    <path d="M1114 376 l7 7 l13 -15" fill="none" stroke="#0B4F8A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="64" y="84" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="16" letter-spacing=".18em" fill="#0E7490">AI &amp; SOFTWARE ENGINEER  ·  SKOPJE  ·  CET</text>
-    <text x="58" y="172" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="-.035em" fill="#03141A">Andrej Angelovski</text>
-    <text x="64" y="226" font-family="Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="33" font-weight="600" letter-spacing="-.012em" fill="url(#inkhl)">AI systems that hold up when the stakes are real.</text>
-    <rect x="64" y="262" width="266" height="33" rx="16" fill="#0F9F7A" fill-opacity=".12" stroke="#0F9F7A" stroke-opacity=".45"/><circle class="pulse" cx="81" cy="278" r="4.5" fill="#0F9F7A"/><text x="94" y="283.8" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="15" letter-spacing=".04em" fill="#0F9F7A">OPEN TO REMOTE AI ROLES</text>
-    <rect x="342" y="262" width="119" height="32" rx="16" fill="#EEF6F8" stroke="#03141A" stroke-opacity=".10"/><text x="355" y="283.2" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="15" fill="#334155">Applied AI</text><rect x="471" y="262" width="175" height="32" rx="16" fill="#EEF6F8" stroke="#03141A" stroke-opacity=".10"/><text x="484" y="283.2" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="15" fill="#334155">Knowledge graphs</text><rect x="656" y="262" width="138" height="32" rx="16" fill="#EEF6F8" stroke="#03141A" stroke-opacity=".10"/><text x="669" y="283.2" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace" font-size="15" fill="#334155">Verification</text>
+    <circle cx="1112" cy="292" r="17" fill="#1E7BE0" fill-opacity=".10" stroke="#1E7BE0" stroke-opacity=".55"/>
+    <path d="M1105 292 l5 5 l10 -11" fill="none" stroke="#0B4F8A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <rect x=".5" y=".5" width="1199" height="429" rx="17.5" fill="none" stroke="#03141A" stroke-opacity=".10"/>
+  <rect x=".5" y=".5" width="1199" height="359" rx="17.5" fill="none" stroke="#03141A" stroke-opacity=".10"/>
 </svg>
