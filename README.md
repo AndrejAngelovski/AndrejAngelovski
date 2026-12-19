@@ -1,8 +1,8 @@
 <a href="https://andrej-portfolio-three.vercel.app">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg?v=3">
-    <img alt="Andrej Angelovski. I build AI systems that have to be right." src="assets/hero-light.svg?v=3" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark-ed.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light-ed.svg">
+    <img alt="Andrej Angelovski. I build AI systems that have to be right." src="assets/hero-light-ed.svg" width="100%">
   </picture>
 </a>
 
@@ -14,8 +14,8 @@ Lately I've been building **[verigate](https://github.com/AndrejAngelovski/verig
 
 <br>
 
-<a href="https://github.com/AndrejAngelovski/verigate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-verigate-dark.svg?v=3"><img alt="verigate: a CI gate for AI-written Python that proves code against its contracts with Z3 and checks the contracts are not vacuous. Open source." src="assets/card-verigate-light.svg?v=3" width="49%"></picture></a>&nbsp;<a href="https://www.makedonskadrzava.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-makedonska-dark.svg?v=3"><img alt="MakedonskaDrzava.com: a digital heritage library with retrieval-augmented answers that cite their source. Live." src="assets/card-makedonska-light.svg?v=3" width="49%"></picture></a>
-<a href="https://andrej-portfolio-three.vercel.app/#holter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-holter-dark.svg?v=3"><img alt="Holter ECG review: a clinician-led 24-hour ECG workstation where machine findings stay proposals until confirmed. Prototype." src="assets/card-holter-light.svg?v=3" width="49%"></picture></a>&nbsp;<a href="https://andrej-portfolio-three.vercel.app/#airgo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-airgo-dark.svg?v=3"><img alt="AirGo Control Tower: airport-parking operations with event-sourced commands and a 3D digital twin. Prototype." src="assets/card-airgo-light.svg?v=3" width="49%"></picture></a>
+<a href="https://github.com/AndrejAngelovski/verigate"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-verigate-dark-ed.svg"><img alt="verigate: a CI gate for AI-written Python that proves code against its contracts with Z3 and checks the contracts are not vacuous. Open source." src="assets/card-verigate-light-ed.svg" width="49%"></picture></a>&nbsp;<a href="https://www.makedonskadrzava.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-makedonska-dark-ed.svg"><img alt="MakedonskaDrzava.com: a digital heritage library with retrieval-augmented answers that cite their source. Live." src="assets/card-makedonska-light-ed.svg" width="49%"></picture></a>
+<a href="https://andrej-portfolio-three.vercel.app/#holter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-holter-dark-ed.svg"><img alt="Holter ECG review: a clinician-led 24-hour ECG workstation where machine findings stay proposals until confirmed. Prototype." src="assets/card-holter-light-ed.svg" width="49%"></picture></a>&nbsp;<a href="https://andrej-portfolio-three.vercel.app/#airgo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-airgo-dark-ed.svg"><img alt="AirGo Control Tower: airport-parking operations with event-sourced commands and a 3D digital twin. Prototype." src="assets/card-airgo-light-ed.svg" width="49%"></picture></a>
 
 <br>
 
